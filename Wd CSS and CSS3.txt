@@ -1,0 +1,47 @@
+CSS Selectors & Styling 
+ 
+Theory Assignment 
+ 
+Question 1: What is a CSS selector? Provide examples of element, class, and ID selectors.
+
+->	    A CSS selector is a pattern used to select (target) HTML elements so that you can apply styles to them.
+	    Types of CSS Selectors :  
+	    Element Selector : All elements of that tag
+	    Class Selector : Multiple elements
+	    ID Selector : One unique element
+
+Question 2: Explain the concept of CSS specificity. How do conflicts between multiple styles get resolved? 
+
+->	    
+
+
+Question 3: What is the difference between internal, external, and inline CSS? Discuss the advantages and disadvantages of each approach. 
+
+->	    Inline CSS : Inline CSS means you write CSS directly inside an HTML tag using the style attribute.
+	    Advantages: Fast and easy for quick testing or single element styling.
+	                Highest specificity, so it overrides internal and external CSS.
+			No need for separate CSS files—works immediately.
+
+	    Disadvantages: Not reusable (har element me style likhna padega).
+			   HTML becomes messy and difficult to maintain.
+			   Not good for large websites.
+			   Slows development since repetition zyada hoti hai.
+	    
+->	    Internal CSS : Internal CSS is written inside the HTML file within a <style> tag in the <head> section.
+	    Advantages: Easy to manage for single-page websites.
+			Styles are in one place inside the HTML.
+			Does not require external file linking.
+
+	    Disadvantages: Not reusable across multiple pages.
+			   Increases page size (HTML + CSS mixed).
+			   Slower load time compared to external CSS.	    
+
+->	    External CSS : External CSS is written in a separate .css file and linked using <link>.
+	    Advantages: Best for large websites.
+			CSS file is cached, so next time webpage loads faster.
+			HTML remains clean and small.
+			Reusable across multiple pages.
+
+	    Disadvantages: Requires an extra HTTP request (first load slightly slower).
+			   If the CSS file fails to load, page may appear unstyled.
+
